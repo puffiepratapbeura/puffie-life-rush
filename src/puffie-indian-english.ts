@@ -673,7 +673,7 @@ const cache = new Map<string, string>();export function indianEnglish(value: str
     const pattern = new RegExp(`(?<![\\p{L}])${escapeRegExp(from)}(?![\\p{L}])`, "giu");
     out = out.replace(pattern, (match) => matchCase(match, to));
   }
-  } cache.set(value, out); return out;
+  cache.set(value, out); return out;
 }
 
 function translateElement(root: ParentNode) {
