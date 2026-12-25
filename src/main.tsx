@@ -6,7 +6,7 @@ import { browserSaveStorage, createSaveStore } from "../viewkit/save";
 import { browserSoundDeps, createSoundEngine, SoundProvider } from "../viewkit/sound";
 import { probeAvif } from "../viewkit/preload";
 import { App } from "./App";
-import "./style.css";
+import "./style.css"; import { startIndianEnglish } from "./puffie-indian-english"; startIndianEnglish();
 
 /** `?seed=N` repete a mesma partida (mesmo clima, eventos e bots); sem ele, cada abertura sorteia uma semente nova. */
 function initialSeed(search: string): number {
